@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Reset & Dasar (Selaras dengan SakuCatat) */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f0f4f8;
+            color: #2d3748;
+            line-height: 1.6;
+        }
+
+        /* Header & Navigasi */
+        header {
+            background-color: #2b6cb0;
+            color: white;
+            padding: 18px 20px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+        }
+
+        .nav-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .nav-brand h1 {
+            font-size: 1.6rem;
+            letter-spacing: 0.5px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 12px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 600;
+            padding: 8px 16px;
+            border-radius: 8px;
+            transition: background-color 0.2s;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+
+        /* Container Utama */
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+
+        /* Bagian Judul & Deskripsi Aplikasi */
+        .about-header {
+            background: #ffffff;
+            padding: 35px 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            margin-bottom: 40px;
+            border-top: 5px solid #2b6cb0;
+        }
+
+        .about-header h2 {
+            font-size: 2rem;
+            color: #2b6cb0;
+            margin-bottom: 10px;
+        }
+
+        .about-header .underline {
+            width: 70px;
+            height: 4px;
+            background-color: #2b6cb0;
+            margin: 0 auto 20px;
+            border-radius: 2px;
+        }
+
+        .about-header p {
+            font-size: 1rem;
+            color: #4a5568;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Judul Tim */
+        .team-title {
+            font-size: 1.5rem;
+            color: #1a202c;
+            margin-bottom: 25px;
+        }
+
+        /* Grid Profil Tim */
+        .team-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .profile-card {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 30px 20px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+            border-top: 5px solid #2b6cb0;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .profile-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+        }
+
+        .profile-img {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #ebf8ff;
+            margin-bottom: 18px;
+        }
+
+        .profile-card h3 {
+            font-size: 1.2rem;
+            color: #1a202c;
+            margin-bottom: 6px;
+        }
+
+        .profile-card .role {
+            display: inline-block;
+            font-size: 0.8rem;
+            font-weight: 700;
+            padding: 4px 12px;
+            border-radius: 12px;
+            background: #ebf8ff;
+            color: #2b6cb0;
+            margin-bottom: 14px;
+        }
+
+        .profile-card p {
+            font-size: 0.9rem;
+            color: #4a5568;
+            margin-bottom: 20px;
+        }
+
+        .btn-contact {
+            display: inline-block;
+            padding: 8px 20px;
+            background-color: #2b6cb0;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 0.88rem;
+            font-weight: 600;
+            transition: background-color 0.2s;
+        }
+
+        .btn-contact:hover {
+            background-color: #00c81e;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 25px 20px;
+            margin-top: 40px;
+            color: #718096;
+            font-size: 0.88rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header & Navigasi -->
+    <header>
+        <div class="nav-container">
+            <div class="nav-brand">
+                <h1>SakuCatat</h1>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">Beranda</a>
+                <a href="about.html" class="active">About Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Bagian Judul & Penjelasan SakuCatat -->
+        <section class="about-header">
+            <h2>Tentang SakuCatat</h2>
+            <div class="underline"></div>
+            <p>
+                <strong>SakuCatat</strong> adalah aplikasi catatan dan referensi belajar berbasis web yang dirancang agar mahasiswa maupun pelajar dapat menyimpan, mengelompokkan, dan mencari materi kuliah, tugas, serta catatan penting lainnya dengan cepat dan rapi di satu tempat.
+            </p>
+        </section>
+
+        <!-- Bagian Profil Tim -->
+        <h2 class="team-title">Tim Pengembang</h2>
+        <div class="team-container">
+            
+            <!-- Profil 1 -->
+            <div class="profile-card">
+                <img src="img/hafizh.jpeg" alt="hafizh alfarizi" class="profile-img">
+                <h3>Hafizh Alfarizi</h3>
+                <span class="role">Project Manager & Developer</span>
+                <p>Bertanggung jawab pada perancangan konsep, pengelolaan sistem, dan pengembangan fitur utama SakuCatat.</p>
+                <a href="https://wa.me/6289604176932?text=Halo%20Hafizh,%20saya%20ingin%20bertanya%20tentang%20SakuCatat." target="_blank" class="btn-contact">Hubungi via WA</a>
+            </div>
+
+            <!-- Profil 2 -->
+            <div class="profile-card">
+                <img src="img/MARSYA.jpeg" alt="Marsya Putri Ifanka" class="profile-img">
+                <h3>Marsya Putri Ifanka</h3>
+                <span class="role">UI/UX Designer</span>
+                <p>Merancang antarmuka yang bersih, responsif, dan nyaman digunakan untuk kebutuhan pencatatan sehari-hari.</p>
+                <a href="https://wa.me/6285809968769?text=Halo%20Marsya,%20saya%20ingin%20bertanya%20tentang%20SakuCatat." target="_blank" class="btn-contact">Hubungi via WA</a>
+            </div>
+
+            <!-- Profil 3 -->
+            <div class="profile-card">
+                <img src="img/IKHSAN.jpeg" alt="Rahmad Ikhsan Daneyas" class="profile-img">
+                <h3>Rahmad Ikhsan Daneyas</h3>
+                <span class="role">Backend & Documentation</span>
+                <p>Fokus pada struktur penyimpanan data, pengujian fitur, serta penyusunan dokumentasi proyek.</p>
+                <a href="https://wa.me/6289525727710?text=Halo%20Ikhsan,%20saya%20ingin%20bertanya%20tentang%20SakuCatat." target="_blank" class="btn-contact">Hubungi via WA</a>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 SakuCatat. Dibuat dengan sederhana untuk mendukung produktivitas belajar.</p>
+    </footer>
+
+</body>
+</html>
